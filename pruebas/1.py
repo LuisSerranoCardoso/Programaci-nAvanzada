@@ -1,3 +1,3 @@
-days = 7
+day = 7
 print("Días")
-print(days)
+print(day)
