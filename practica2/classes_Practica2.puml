@@ -1,0 +1,24 @@
+@startuml classes_Practica2
+set namespaceSeparator none
+class "Time" as time.Time {
+  TIME_FORMATS : tuple
+  __hours : int
+  __minutes : int
+  __seconds : int
+  __time_format : str
+  hours
+  minutes
+  seconds
+  time_count : int
+  time_format
+  __assign_format(time_format: str) -> bool
+  __init__() -> None
+  __is_24hour_format() -> bool
+  _is_valid_time(hours: int, minutes: int, seconds: int) -> bool
+  from_string(time_string: str) -> 'Time | None'
+  get_time() -> tuple[int, int, int, str]
+  get_time_count() -> int
+  is_valid_format(time_format: str) -> bool
+  set_time(hours: int, minutes: int, seconds: int, time_format: str) -> bool
+}
+@enduml

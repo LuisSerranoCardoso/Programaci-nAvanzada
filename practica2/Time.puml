@@ -1,0 +1,15 @@
+@startuml
+
+skinparam classAttributeIconSize 0
+
+class Time {
+    {static} + TIME_FORMATS: tuple
+    {static} + time_count: int = 0
+
+    - __hours: int
+    - __minutes: int
+    - __seconds: int
+    - __time_format: str
+}
+
+@enduml
